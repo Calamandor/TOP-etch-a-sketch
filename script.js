@@ -15,3 +15,12 @@ function makeGrid(size){
 }
 
 makeGrid(16);
+
+const cells = document.querySelectorAll(".cell");
+
+cells.forEach(cell =>{
+    cell.addEventListener("mouseenter", (e) => {
+        console.log(e.target)
+        e.target.setAttribute("style", "background-color:black");
+    })
+})
