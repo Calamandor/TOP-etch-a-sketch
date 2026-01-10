@@ -1,5 +1,14 @@
+const GRIDSIZE = 600;
+let rows = 16;
+let cols = 16;
+
+
+const container = document.querySelector(".container");
+container.style.width = `${GRIDSIZE}px`;
+container.style.height = `${GRIDSIZE}px`;
+
+
 function makeGrid(size){
-    const container = document.querySelector(".container")
     container.innerHTML = '';
     
     for (let i = 0; i < size; i++){
