@@ -15,7 +15,7 @@ function makeGrid(size){
     
 }
 
-makeGrid(16);
+const btn = document.querySelector("#gridSize");
 
 const cells = document.querySelectorAll(".cell");
 
