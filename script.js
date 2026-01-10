@@ -27,10 +27,17 @@ function makeGrid(size){
     
 }
 
+function removeCells() {
+    while (container.firstChild) {
+        container.removeChild(container.firstChild);
+    }
+}
+
 const btn = document.querySelector("#gridSize");
 
 btn.addEventListener("click", ()=>{
     let size = parseInt(prompt("Enter a number for grid size", 16));
+    removeCells();
     makeGrid(size);
     
 });
