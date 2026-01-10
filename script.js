@@ -11,15 +11,14 @@ container.style.height = `${GRIDSIZE}px`;
 function makeGrid(size){
     container.innerHTML = '';
     
-    for (let i = 0; i < size; i++){
-        const col = document.createElement("div");
-        col.setAttribute("class", "column")
-        for (let j = 0; j < size; j++){
-            const cell = document.createElement("div")
-            cell.setAttribute("class","cell");
-            col.appendChild(cell);
-        }
-        container.appendChild(col);
+    for (let i = 0; i < (size * size); i++){
+        const cell = document.createElement("div")
+        cell.setAttribute("class","cell");        
+        cell.style.width = `${(GRIDSIZE / cols) - 2}px`;
+        cell.style.height = `${(GRIDSIZE / rows) - 2}px`;
+        cell.classList.add("cell");
+
+        container.appendChild(cell);
     }
     
 }
