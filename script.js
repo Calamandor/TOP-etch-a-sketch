@@ -1,6 +1,5 @@
 const GRIDSIZE = 600;
-let rows = 16;
-let cols = 16;
+let sqauresPerSide = 16;
 
 
 const container = document.querySelector(".container");
