@@ -12,5 +12,6 @@
 
 
 .container .cell{
+    box-sizing: border-box;
     border: solid 1px black;
 }
