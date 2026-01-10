@@ -19,6 +19,10 @@ function makeGrid(size){
         cell.classList.add("cell");
 
         container.appendChild(cell);
+        
+        cell.addEventListener("mouseenter", (e) => {
+            e.target.style.backgroundColor = "black";
+        });
     }
     
 }
@@ -28,10 +32,5 @@ const btn = document.querySelector("#gridSize");
 btn.addEventListener("click", ()=>{
     let size = parseInt(prompt("Enter a number for grid size", 16));
     makeGrid(size);
-    const cells = document.querySelectorAll(".cell");
-    cells.forEach(cell =>{
-        cell.addEventListener("mouseenter", (e) => {
-            e.target.style.backgroundColor = "black";
-        })
-    })
+    
 });
