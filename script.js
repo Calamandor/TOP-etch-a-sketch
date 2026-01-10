@@ -17,11 +17,13 @@ function makeGrid(size){
 
 const btn = document.querySelector("#gridSize");
 
-const cells = document.querySelectorAll(".cell");
-
-cells.forEach(cell =>{
-    cell.addEventListener("mouseenter", (e) => {
-        console.log(e.target)
-        e.target.setAttribute("style", "background-color:black");
+btn.addEventListener("click", ()=>{
+    let size = parseInt(prompt("Enter a number for grid size", 16));
+    makeGrid(size);
+    const cells = document.querySelectorAll(".cell");
+    cells.forEach(cell =>{
+        cell.addEventListener("mouseenter", (e) => {
+            e.target.style.backgroundColor = "black";
+        })
     })
-})
+});
