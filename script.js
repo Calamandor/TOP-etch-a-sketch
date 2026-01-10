@@ -8,7 +8,7 @@ container.style.width = container.style.height = `${GRIDSIZE}px`;
 
 function makeGrid(sqauresPerSide){
     const numberOfCells = (sqauresPerSide * sqauresPerSide);
-    const cellSize = `${(GRIDSIZE / sqauresPerSide) - 2}px`;
+    const cellSize = `${(GRIDSIZE / sqauresPerSide)}px`;
     
     for (let i = 0; i < numberOfCells; i++){
         const cell = document.createElement("div");       
