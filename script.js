@@ -3,18 +3,16 @@ let sqauresPerSide = 16;
 
 
 const container = document.querySelector(".container");
-container.style.width = `${GRIDSIZE}px`;
-container.style.height = `${GRIDSIZE}px`;
+container.style.width = container.style.height = `${GRIDSIZE}px`;
 
 
-function makeGrid(size){
-    container.innerHTML = '';
+function makeGrid(sqauresPerSide){
+    const numberOfCells = (sqauresPerSide * sqauresPerSide);
+    const cellSize = `${(GRIDSIZE / sqauresPerSide) - 2}px`;
     
-    for (let i = 0; i < (size * size); i++){
-        const cell = document.createElement("div")
-        cell.setAttribute("class","cell");        
-        cell.style.width = `${(GRIDSIZE / cols) - 2}px`;
-        cell.style.height = `${(GRIDSIZE / rows) - 2}px`;
+    for (let i = 0; i < numberOfCells; i++){
+        const cell = document.createElement("div");       
+        cell.style.width = cell.style.height = cellSize;
         cell.classList.add("cell");
 
         container.appendChild(cell);
